@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Keerthi Balasubramanian | Aspiring Data Scientist & Engineer</title>
+
+  <!-- Google font (optional) -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="intro">
+          <h1>Hi, I'm <span class="name">Keez</span></h1>
+          <p class="role">Aspiring Data Scientist & Engineer</p>
+          <p class="tagline">Exploring Data Science and AI</p>
+        </div>
+
+        <nav class="nav">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="about" class="card about-card">
+        <div class="about-grid">
+          <div class="about-text">
+            <h2>About Me</h2>
+            <p>
+              I am an ambitious Data Scientist with a strong foundation in Electronics & Communication Engineering.
+              Skilled in Python, SQL, Machine Learning, and Data Visualization, I enjoy building practical solutions
+              and deriving actionable insights from complex datasets. I aim to apply my technical expertise and
+              analytical mindset to solve real-world problems in data-driven industries.
+            </p>
+          </div>
+
+          <div class="about-photo">
+            <!-- Optional: Add your photo inside images/me.jpg -->
+            <img src="images/me.jpg" alt="Keerthi (Keez) photo" />
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="card">
+        <h2>Projects</h2>
+
+        <div class="project-list">
+          <article class="project">
+            <h3>Spam Detector (Text Classification)</h3>
+            <p>Built a spam classifier using TF-IDF and Naive Bayes, deployed locally with Streamlit.</p>
+            <p><strong>Tools:</strong> Python, scikit-learn, Streamlit</p>
+            <a class="btn" href="https://github.com/keerthib13/streamlit-spam" target="_blank" rel="noopener">View on GitHub</a>
+          </article>
+
+          <!-- You can add more projects here by duplicating the <article> block -->
+        </div>
+      </section>
+
+      <section id="skills" class="card">
+        <h2>Skills</h2>
+        <ul class="skills-grid">
+          <li>Python (pandas, numpy)</li>
+          <li>Machine Learning (scikit-learn)</li>
+          <li>Data Visualization (matplotlib, seaborn)</li>
+          <li>SQL</li>
+          <li>Image Processing (OpenCV)</li>
+          <li>Basic Networking / CCNA concepts</li>
+        </ul>
+      </section>
+
+      <section id="contact" class="card">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:keerthisumathi382@gmail.com">keerthisumathi382@gmail.com</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/keerthi-balasubramanian-16936a289" target="_blank" rel="noopener">linkedin.com/in/keerthi-balasubramanian-16936a289</a></p>
+        <p>GitHub: <a href="https://github.com/keerthib13" target="_blank" rel="noopener">github.com/keerthib13</a></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Keerthi Balasubramanian (Keez). All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script>
+    // Auto year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
